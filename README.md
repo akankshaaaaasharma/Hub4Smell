@@ -1,3 +1,4 @@
+HEAD
 # Hub4Smell Agentic Data Discovery Prototype
 
 Monthly pipeline: search papers -> screen -> read full text -> classify data access -> route ->
@@ -43,3 +44,6 @@ Keep `sending_mode: approve_then_send`; the run stops at drafts and you approve 
 Never writes to the live Hub4Smell repo. Never sends without approval unless `full_auto`.
 Evidence quotes must appear verbatim in the paper or the paper goes to manual review.
 Max emails per run, no repeat emails to the same address within 90 days, test_recipient override.
+=======
+# Hub4Smell
+ 7843541544313d038f7de9a1caca6d8d04270684
