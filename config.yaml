@@ -59,7 +59,7 @@ models:
   screening: "claude-haiku-5-5"    # Model 1: cheap and fast
   reading: "claude-sonnet-5-5"     # Model 2: stronger
 
-# Path to a text file with one DOI per line already in Hub4Smell (optional)
+# Path to a text file with one DOI per line already in Hub4Smell
 existing_repo_dois_file: "data/hub4smell_existing_dois.txt"
 
 sender:
