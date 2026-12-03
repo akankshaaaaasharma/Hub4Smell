@@ -1,0 +1,57 @@
+﻿doi,pmid,title,is_relevant,access_type,access_evidence_quote,repository_name,repository_url,license,subject_count,contact_email,contact_location_in_paper,labeler,second_labeler,notes,difficulty,split
+10.1093/chemse/bjae032,39215656,Psychometric validity of the sum score of the Sniffin' Sticks-Extended Test.,yes,public_repository,,,,,,,,,,"Client list #1: OSF, CSV with scores",easy,dev
+10.3389/fpsyg.2026.1661164,41635505,Improving olfactory assessment: an item response theory analysis of the American English version of the Sniffin' sticks identification subtest.,yes,public_repository,,,,,,,,,,"Client list #2: OSF view-only link, item-level",easy,test
+10.1038/s41531-025-00904-5,40268961,"Development of a simplified smell test to identify Parkinson's disease using multiple cohorts, machine learning and item response theory.",yes,public_repository,,,,,,,,,,Client list #3: Zenodo CC-BY,easy,test
+10.1016/j.dib.2023.109901,38093852,Dataset on assessing olfactory function in the residents of Central Russia using the University of Pennsylvania Smell Identification Test.,yes,public_repository,,,,,,,,,,"Client list #4: Mendeley Data, data paper",easy,dev
+10.1038/s41598-024-65915-3,38956288,Development and validation of the MultiScent-20 digital odour identification test using item response theory.,yes,public_repository,,,,,,,,,,Client list #5: Zenodo,easy,test
+10.7717/peerj.19733,41180492,Sniffin' sticks smell identification test: exploring measurement properties in an adult Brazilian healthcare professionals sample.,yes,public_repository,,,,,,,,,,Client list #6: Zenodo,easy,test
+10.1038/s43856-022-00095-7,35603293,An olfactory self-test effectively screens for COVID-19.,yes,in_paper,,,,,,,,,,Client list #7: Supplementary Data 1 and 2,medium,dev
+10.1371/journal.pone.0301264,38635771,Remote olfactory assessment using the NIH Toolbox Odor Identification test and the brain health registry.,yes,in_paper,,,,,,,,,,Client list #10: S1 Data spreadsheet,medium,test
+10.3390/life12101487,36294922,Chemosensory Dysfunction in Long-Term COVID-19 Assessed by Self-Reported and Direct Psychophysical Methods.,yes,public_repository,,,,,,,,,,Client list #11: OSF view-only link,easy,test
+10.1371/journal.pone.0306290,38950019,High prevalence of long-term olfactory disorders in healthcare workers after COVID-19: A case-control study.,yes,public_repository,,,,,,,,,,"Client list #12: OSF, score level",easy,dev
+10.1098/rstb.2019.0265,32306872,Consequences of undetected olfactory loss for human chemosensory communication and well-being.,yes,public_repository,,,,,,,,,,Client list #14: figshare,easy,test
+10.1212/wnl.0000000000207077,36849448,Updated Percentiles for the University of Pennsylvania Smell Identification Test in Adults 50 Years of Age and Older.,yes,restricted,,,,,,,,,,Client list #15: PPMI application and data use agreement,medium,test
+10.1371/journal.pone.0107541,25271633,Olfactory dysfunction predicts 5-year mortality in older adults.,yes,restricted,,,,,,,,,,Client list #16: ICPSR free account for public-use file; team should decide if this counts as restricted,hard,dev
+10.1093/arclin/acae033,38563046,Correction to: Normative Data for the 12-Item Sniffin' Sticks Odor Identification Test in Older Adults.,yes,restricted,,,,,,,,,,Client list #17: ARIC proposal to study group,medium,test
+10.1212/wnl.0000000000006919,30651382,Impaired olfaction is associated with cognitive decline and neurodegeneration in the brain.,yes,restricted,,,,,,,,,,Client list #18: Rush resource request,medium,test
+10.1093/chemse/bjab012,33773496,SCENTinel 1.0: Development of a Rapid Test to Screen for Smell Loss.,yes,public_repository,,,,,,,,,,Client list #19: paper's OSF link is private (dead link); real data in dbGaP,hard,dev
+10.1101/2022.03.08.22272086,,The Adaptive Olfactory Measure of Threshold (ArOMa-T): A rapid test of olfactory function,yes,on_request,,,,,,,,,,"Client list #20: paper says on request, no link; data actually in dbGaP",hard,test
+10.1093/chemse/bjag012,42087814,Evaluating methods for quantitative olfactory assessment: a comparative longitudinal analysis of Sniffin' Sticks and alternative tools.,yes,restricted,,,,,,,,,,"Client list backup: DANS, users may not request access",medium,test
+10.1371/journal.pone.0295911,38198490,Diagnostic accuracy of the screenings Sniffin' Sticks Test (SST-12) in COVID-19 induced olfactory disorders.,yes,on_request,,,,,,,,,,"Client list backup: DataverseNL, on request",medium,dev
+10.1038/s41598-026-60466-1,,"Canine ""Sniffin' Sticks"" enable behavioural olfactometry to complement neurological examination in dogs.",,,,,,,,,,,,,,dev
+10.3390/ani16091324,,From Control to Clue: Integrating Olfaction into the Object-Choice Task for Domestic Dogs (Canis familiaris).,,,,,,,,,,,,,,test
+10.1016/j.conb.2026.103214,,"Advances in mosquito olfaction: Genetic, genomic, and behavioral approaches in Aedes aegypti.",,,,,,,,,,,,,,test
+10.4193/rhin26.275,,Platelet-rich plasma for COVID-19 olfactory dysfunction: a systematic review and meta-analysis.,,,,,,,,,,,,,,dev
+10.20944/preprints202607.2369.v1,,Olfactory Test Accuracy in Distinguishing Tremor-Dominant Parkinson's Disease from Essential Tremor: A Systematic Review and Meta-Analysis,,,,,,,,,,,,,,test
+10.22541/au.170665375.57981940/v1,,Systematic Review and Meta-Analysis of Sniffin Sticks Test performance in different countries.,,,,,,,,,,,,,,test
+10.1111/1750-3841.17298,,FlavorDB2: An updated database of flavor molecules.,,,,,,,,,,,,,,dev
+10.1109/jsen.2024.3479238,,Enhanced Odor Detection Using a Biomimetic Olfactory Model in Electronic Nose,,,,,,,,,,,,,,test
+10.5281/zenodo.21279313,,Research Data Management Guides - De Moraes/Mescher Laboratory - ETHZ,,,,,,,,,,,,,,test
+10.1136/bmjopen-2026-119127,,"COPANOS: use of gabapentin in the management of post-viral parosmia - a double-blind, randomised, placebo-controlled, multi-site trial - study protocol.",,,,,,,,,,,,,,dev
+10.1186/s12863-025-01360-z,,Genome-wide association study meta-analysis uncovers novel genetic variants associated with olfactory dysfunction.,,,,,,,,,,,,,,test
+10.1371/journal.pone.0318145,,Nomogram for predicting olfactory disorder in obstructive sleep apnea: A retrospective study based on a multicenter database.,,,,,,,,,,,,,,test
+10.1371/journal.pone.0325560,,Olfactory dysfunction and amyloid-positivity in Parkinson's disease-longitudinal analysis of cognitive decline and cerebrospinal fluid markers.,,,,,,,,,,,,,,dev
+10.1093/chemse/bjaf029,,A new method for automated olfactory threshold testing.,,,,,,,,,,,,,,test
+10.1007/s12070-025-05486-5,,Identification of the Most Common Odours Recognizable in the South Indian Community.,,,,,,,,,,,,,,test
+10.15537/smj.2024.45.1.20230422,,Cross-cultural modification of the University of Pennsylvania smell identification test for the Saudi Arabian population: Validation and normative values.,,,,,,,,,,,,,,dev
+10.1007/s00405-024-08646-5,,Assessment of olfactory recovery after COVID-19: cross-sectional study.,,,,,,,,,,,,,,test
+10.1038/s41598-024-62114-y,,Assessment of smell disturbances 6 months after COVID-19 in Polish population.,,,,,,,,,,,,,,test
+10.1038/s41598-025-16900-x,,Effects of one year of extreme isolation in Antarctica on olfactory and gustatory functions.,,,,,,,,,,,,,,dev
+10.3390/biology13070503,,Olfactory Function as a Potential Predictor of Cognitive Impairment in Men and Women.,,,,,,,,,,,,,,test
+10.1159/000549019,,Real-World Outcomes of 3-Month Olfactory Training on Post-COVID-19 Parosmia.,,,,,,,,,,,,,,test
+10.1093/chemse/bjae011,,Factors influencing olfactory function in an adult general population sample: the CHRIS study.,,,,,,,,,,,,,,dev
+10.1001/jamanetworkopen.2025.33815,,Olfactory Dysfunction After SARS-CoV-2 Infection in the RECOVER Adult Cohort.,,,,,,,,,,,,,,test
+10.1093/gerona/glaf199,,Poor olfaction and risk of heart failure in the Atherosclerosis Risk in Communities Study.,,,,,,,,,,,,,,test
+10.1002/alr.70130,,Olfactory Bulb Volume Reflects Olfactory Dysfunction and Network Organization: Insights From the Population-Based Rhineland Study.,,,,,,,,,,,,,,dev
+10.1212/wnl.0000000000213706,,Olfaction and Plasma Biomarkers of Alzheimer Disease and Neurodegeneration in the Atherosclerosis Risk in Communities Study.,,,,,,,,,,,,,,test
+10.1007/s00405-024-08900-w,,The olfactory test established by Henkin: is it reliable and does it correlate to established psychophysical tests?,,,,,,,,,,,,,,test
+10.1007/s00405-024-08811-w,,A novel olfactory sorting task.,,,,,,,,,,,,,,dev
+10.1016/j.prdoa.2024.100270,,Comparing smell identification ability among different motor subtypes of Parkinson's disease using the Vietnamese Smell Identification Test and the Brief Smell Identification Test.,,,,,,,,,,,,,,test
+10.1155/2024/3561881,,China's Modified Version of Sniffin' Sticks 12-Identification Test Used in Chinese Parkinson's Disease and Multiple System Patients: Comparison of Three Olfactory Testing Methods.,,,,,,,,,,,,,,test
+10.1038/s41597-026-08117-y,,An LLM-driven Chinese Corpus of Human Olfactory Descriptions and Entity Annotations.,,,,,,,,,,,,,,dev
+10.1055/s-0045-1810003,,"Is it Possible to Reuse the University of Pennsylvania Smell Identification Test (UPSIT)? The ""2 Zs"" Protocol.",,,,,,,,,,,,,,test
+10.64898/2026.03.28.26349316,,"SMELL-RS: A Self-administered, Digital Test for Olfactory Dysfunction that is Rapid, Reliable, and Accurate",,,,,,,,,,,,,,test
+10.1101/2024.08.09.24311696,,"Development of a Simplified Smell Test to Identify Patients with Typical Parkinson's as Informed by Multiple Cohorts, Machine Learning and External Validation",,,,,,,,,,,,,,dev
+10.1159/000551302,,Vitamin A-Containing Intranasal Drops Improve Odour Detection Threshold.,,,,,,,,,,,,,,test
+10.1159/000552191,,Combined Olfactory Testing and Substantia Nigra Hyperechogenicity for Diagnostic Differentiation of Parkinson's Disease.,,,,,,,,,,,,,,test
+10.1159/000553279,,Cognitive Function and Olfactory Ability in the Elderly: An Association Analysis.,,,,,,,,,,,,,,dev

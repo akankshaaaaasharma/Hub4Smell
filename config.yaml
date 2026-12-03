@@ -1,0 +1,74 @@
+project: hub4smell
+prompt_version: "v1"
+
+# dry_run = draft emails only, never send
+# approve_then_send = drafts wait for a human to approve (python -m src.pipeline approve)
+# full_auto = send as soon as drafted (do NOT use while testing)
+sending_mode: approve_then_send
+
+date_window:
+  start_if_first_run: "2024-01-01"   # change after talking to the client
+  overlap_days: 7
+
+# TODO: replace with the client's real list
+keywords:
+  test_names: [
+    "UPSIT", "University of Pennsylvania Smell Identification Test", "Unirhinal UPSIT",
+    "Brief Smell Identification Test", "B-SIT", "Sniffin' Sticks", "Sniffin Sticks",
+    "Extended Sniffin' Sticks", "Sniffin' Test of Odor Memory", "Q-Sticks",
+    "Le Nez du Vin", "Alcohol Sniff Test", "Kremer Olfactory Identification Test",
+    "Four-Minute Odor Identification Test", "Pocket Smell Test", "Quick Smell Test", "Q-SIT",
+    "Short Olfactory Screening Test", "Odorized Marker Screening Test",
+    "Parkinson Disease-Selective Odor Identification Test", "Connecticut Smell Test",
+    "Short Connecticut Smell Test", "OLFACAT", "PREDICT-PD Smell Identification Test",
+    "Ethyl Alcohol Threshold Test", "Phenyl Threshold Test", "Squeeze Bottle Threshold Test",
+    "Yes-No Odor Discrimination Test", "San Diego Odor Identification Test",
+    "Scandinavian Odor Identification Test", "SOIT", "Jet Stream Olfactometer", "Smell Diskettes",
+    "Retronasal Powder Identification Test", "Odor Stick Identification Test", "OSIT-J",
+    "Open Essence", "Thai Smell Identification Test", "Olfaction Function Field Exam",
+    "Italian Olfactory Identification Test", "Indian Smell Identification Test",
+    "NIH Toolbox Odor Identification Test", "Self-Administered Computerized Olfactory Test",
+    "NHANES Pocket Smell Test", "Taiwan Smell Identification Test", "Snap and Sniff",
+    "Affordable Rapid Olfaction Array Test", "Dusseldorf Odor Discrimination Test",
+    "Henkin Olfactory Threshold Test", "T&T Olfactometer", "Koelega Threshold Test",
+    "Amoore Threshold Test", "Utrecht Odour Identification Test", "Viennese Odor Test",
+    "European Test of Olfactory Capabilities", "Biolfa", "Barcelona Smell Test",
+    "Odor Perception and Semantics Battery", "Candy Smell Test", "Lyon Clinical Olfactory Test",
+    "MONEX-40", "Leicester Semi-Automated Threshold Test", "Smell-S", "Smell-R",
+    "Odor Identification Test for Children", "Pediatric Smell Wheel", "U-Sniff", "Universal Sniff",
+    "Kradeo Odor Identification Test", "Paediatric Barcelona Olfactory Test",
+    "Rapid Screening of Identification Test for Children",
+    "Aromha", "ArOMa-T", "Adaptive Olfactory Measure of Threshold", "SCENTinel", "U-Smell-It"
+  ]
+  olfaction_terms: ["olfaction", "olfactory", "smell identification", "odor identification", "odour identification", "odor threshold", "odour threshold", "smell test", "smell loss", "olfactory function", "olfactory dysfunction", "anosmia", "hyposmia", "parosmia"]
+  population_terms: ["human", "participants", "patients", "subjects"]
+  access_terms: ["data availability", "data sharing", "available upon request", "repository", "open data", "OSF", "Zenodo", "Figshare", "dbGaP", "Vivli", "Dryad"]
+
+sources:
+  europepmc: true
+  pubmed: true
+  openalex: false
+openalex_mailto: "as22235@njit.edu"
+
+thresholds:
+  screening_min_confidence: 0.7
+  extraction_min_confidence: 0.6
+  max_results_per_source_per_run: 1000
+
+models:
+  screening: "claude-haiku-5-5"    # Model 1: cheap and fast
+  reading: "claude-sonnet-5-5"     # Model 2: stronger
+
+# Path to a text file with one DOI per line already in Hub4Smell (optional)
+existing_repo_dois_file: "data/hub4smell_existing_dois.txt"
+
+sender:
+  name: "Akanksha"
+  email: "as22235@njit.edu"
+  affiliation: "NJIT, on behalf of the Hub4Smell project"
+  project_blurb: "Hub4Smell is a repository that collects human olfactory (smell test) data to support research."
+
+sending:
+  test_recipient: "as22235@njit.edu"
+  max_emails_per_run: 10
+  no_repeat_days: 90
